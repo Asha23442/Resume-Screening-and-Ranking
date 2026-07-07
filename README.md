@@ -4,8 +4,8 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Tests](https://img.shields.io/badge/tests-29%20passed-brightgreen.svg)](#testing-instructions)
 
-> **GitHub Repository:** [YOUR_GITHUB_USERNAME/resume-screening-ranking-system](https://github.com/YOUR_GITHUB_USERNAME/resume-screening-ranking-system)  
-> **Author:** [Your Name]  
+> **GitHub Repository:** (https://github.com/Asha23442/Resume-Screening-and-Ranking)  
+> **Author:** ASHA H  
 > **Project Type:** Command-line Python application (no web/GUI interface)
 
 ---
