@@ -1,0 +1,57 @@
+{
+  "best_model": "GradientBoosting",
+  "model_comparison": {
+    "RandomForest": {
+      "mae": 0.6367,
+      "rmse": 0.6423,
+      "r2": 0.8254
+    },
+    "GradientBoosting": {
+      "mae": 0.2657,
+      "rmse": 0.3155,
+      "r2": 0.9579
+    }
+  },
+  "best_model_feature_importances": {
+    "tfidf_similarity": 0.2684,
+    "semantic_similarity": 0.262,
+    "skill_match_percentage": 0.0314,
+    "matched_skills_count": 0.0126,
+    "missing_skills_count": 0.0035,
+    "experience_match_score": 0.0386,
+    "education_match_score": 0.0064,
+    "keyword_overlap_score": 0.342,
+    "certification_relevance_score": 0.0142,
+    "project_relevance_score": 0.0208
+  },
+  "test_set_regression": {
+    "mae": 0.2657,
+    "rmse": 0.3155,
+    "r2": 0.9579
+  },
+  "ranking_evaluation": {
+    "final_score_ranking": {
+      "spearman_correlation": 0.8303,
+      "ndcg@3": 0.9974,
+      "ndcg@5": 0.9332,
+      "ndcg@10": 0.9866
+    },
+    "ml_prediction_ranking": {
+      "spearman_correlation": 0.9515,
+      "ndcg@3": 0.9926,
+      "ndcg@5": 0.9943,
+      "ndcg@10": 0.9951
+    }
+  },
+  "similarity_method": "both",
+  "num_candidates": 10,
+  "scoring_weights": {
+    "skill_match": 0.3,
+    "nlp_similarity": 0.2,
+    "experience": 0.2,
+    "education": 0.1,
+    "qualifications": 0.1,
+    "ml_prediction": 0.1
+  },
+  "limitations_note": "Ranking evaluation uses synthetic labels created for demonstration. Metrics may not reflect real-world hiring accuracy. A learning-to-rank model (e.g., LambdaMART) would be preferred with sufficient recruiter-labeled historical data."
+}

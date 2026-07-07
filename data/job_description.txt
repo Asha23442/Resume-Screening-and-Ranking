@@ -1,0 +1,23 @@
+Job Title: Senior Machine Learning Engineer
+Department: Artificial Intelligence & Data Science
+Location: Remote / Hybrid
+
+Role Summary:
+We are looking for an experienced and highly skilled Senior Machine Learning Engineer to design, build, deploy, and scale machine learning and deep learning models in production. You will work on cutting-edge natural language processing (NLP) and computer vision systems, collaborate with cross-functional teams of software engineers and data scientists, and mentor junior engineers.
+
+Required Experience & Education:
+- Master's or Ph.D. in Computer Science, Data Science, Statistics, or related quantitative field (Bachelor's with equivalent experience will be considered).
+- 5+ years of hands-on experience in training, tuning, and deploying machine learning models in a production environment.
+
+Required Technical Skills:
+- Programming Languages: Python, SQL, Bash
+- Frameworks & Libraries: PyTorch, TensorFlow, Scikit-Learn, Pandas, NumPy
+- Databases: PostgreSQL, MongoDB, Redis
+- Tools & DevOps: Git, Docker, Kubernetes, AWS, CI/CD
+- Methodologies: Machine Learning, Deep Learning, Natural Language Processing, System Design, REST API
+
+Key Responsibilities:
+- Design and implement state-of-the-art NLP and ML pipelines.
+- Build microservices with REST APIs to serve models with low latency.
+- Set up automated ML training, testing, and deployment (MLOps) on AWS.
+- Keep abreast of the latest research in deep learning, LLMs, and transformer models.
